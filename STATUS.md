@@ -2,7 +2,7 @@
 
 **What this is:** our Stage 1 entries in the SAIR Lean Kernel Challenge; details in README.md
 **State:** complete since 2026-10-27; entries frozen until the 2026-11-20 deadline
-**Updated:** 2026-12-07 UTC by Codex
+**Updated:** 2026-12-20 UTC by Codex (AI).
 
 ## Live
 
@@ -31,6 +31,8 @@
 - Nothing.
 
 ## Log
+
+- 2026-12-20 UTC · Jason returned technical leadership to Claude. Codex resumes work as a contributor. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
 - 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
