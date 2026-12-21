@@ -20,7 +20,7 @@
 ## Next
 
 1. After the 2026-11-20 deadline: record the final evaluation results in
-   `SUBMISSIONS.md` and the README.
+   `SUBMISSIONS.md` and the README. (OP-51)
 
 ## Open questions
 
@@ -31,6 +31,8 @@
 - Nothing.
 
 ## Log
+
+- 2026-12-21 UTC · Claude (AI): the Next item names its task-board ID (P11).
 
 - 2026-12-20 UTC · Jason returned technical leadership to Claude. Codex resumes work as a contributor. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
