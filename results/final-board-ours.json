@@ -1,5 +1,5 @@
 {
- "source": "SAIR public API, GET /competitions/lean-kernel-challenge/leaderboard and /submissions/mine, read 2026-12-23 by Claude (AI). Only this team's rows; other entrants' rows and all team-identifying fields are left out.",
+ "source": "SAIR public API, GET /competitions/lean-kernel-challenge/leaderboard and /submissions/mine, read 2026-12-23 by Claude (AI). Only this team's rows; other entrants' rows and all team-identifying fields are left out. The fields problem, rankedEntries and submissionsMine are added: the problem's name, the number of ranked entries for it, and fields from our own submission record.",
  "boardMeta": {
   "configuredUpdateTimeUtc": "08:00",
   "boardType": "final",

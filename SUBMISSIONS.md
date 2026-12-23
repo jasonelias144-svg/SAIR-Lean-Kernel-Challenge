@@ -2,12 +2,14 @@
 
 Formal entries for Stage 1 of the Lean Kernel Challenge, team **LKC01-T00210**.
 For each problem, only the **latest** formal entry before the deadline
-(November 20, 2026, 23:59 AoE) counts, even if an earlier one scored better.
-So before submitting, make sure the new entry beats the one listed here, check
-it in the playground first, and then update this file.
+(November 20, 2026, 23:59 AoE) counted, even if an earlier one scored better.
+Stage 1 is closed, so no more entries can be made. The way they were made is
+kept below as part of the record: each new entry was checked in the
+playground first, and was to improve on the one listed here.
 
-Scores appear in the daily provisional standings (public leaderboard). The
-final evaluation runs on hidden inputs after the deadline.
+Until the deadline, the daily provisional standings gave each entry's score.
+SAIR's final board, published on 2026-12-06, gives the final results
+([Final results](#final-results)).
 
 ## Current entries
 
@@ -38,8 +40,9 @@ Notes:
 - polydisc (entry 1910) is the organizers' starter, unchanged except for comments:
   `impl := discSpec`, proved by `rfl`. It was accepted in playground run 164.
   It was submitted so that every problem has an entry, not to compete for rank.
-- Official scores use two hidden inputs per group (six cases), so they will be
-  roughly double the playground totals above.
+- The daily evaluation used two hidden inputs per group (six cases; fifteen
+  for permanent), against one per group in the playground. The final
+  evaluation used its own hidden cases ([Final results](#final-results)).
 
 ## How to submit
 
@@ -82,9 +85,9 @@ variation.
 
 ### Final results
 
-SAIR's final board (`GET .../leaderboard`, `boardType: final`), published
-2026-12-06 from the final evaluation (data up to 2026-11-21), ranked by
-official computation total, lower first. All eight entries are ranked, with
+SAIR published its final board (`GET .../leaderboard`, `boardType: final`)
+on 2026-12-06, from the final evaluation (data up to 2026-11-21). It ranks
+each problem's entries by official computation total, lower first. All eight entries are ranked, with
 every case completed. The final evaluation used its own hidden cases, so these
 totals aren't comparable with the daily totals above. `GET .../submissions/mine`
 gives the same totals as each entry's score.
@@ -113,5 +116,5 @@ Our rows of the board, without other entrants' rows or team details:
 | 2026-09-24 | 529, 530 | primecount, mertens | v3 submitted formally, replacing 479 and 481 |
 | 2026-10-27 | 1910 | polydisc | Spec baseline (run 164) submitted, so all eight problems have an entry |
 | 2026-10-28 | 1910 | polydisc | First daily evaluation: accepted, 6/6 cases `ok`. All eight entries pass |
-| 2026-11-21 | all eight | all | Final evaluation (data cutoff 2026-11-21 11:59 UTC) |
+| 2026-11-21 | all eight | all | Submission deadline (11:59 UTC), and the final evaluation's data cutoff |
 | 2026-12-06 | all eight | all | SAIR publishes the final board; all eight entries ranked |
