@@ -34,8 +34,8 @@
 
 - 2026-12-23 UTC · Claude (AI): `.claude/settings.json` pre-approves one tool
   for Claude sessions in this repository: the project Drive connector's
-  `trash_file`. That connector can trash only files it created itself, and
-  Drive keeps trashed files for 30 days. Every other deleting action still asks
+  `trash_file`. By its own description, that connector can usually change
+  only files it created itself, and Drive keeps trashed files for 30 days. Every other deleting action still asks
   for approval. The founder's decision, 2026-12-23: "Yes, add it to the repo",
   after asking "Is there a way I can just approve all deleting actions, instead
   of bottlenecking every time you need to delete files?"
