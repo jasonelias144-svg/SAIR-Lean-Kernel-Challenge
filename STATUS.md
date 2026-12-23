@@ -1,7 +1,7 @@
 # Status: SAIR Lean Kernel Challenge
 
 **What this is:** our Stage 1 entries in the SAIR Lean Kernel Challenge; details in README.md
-**State:** complete since 2026-10-27; entries frozen until the 2026-11-20 deadline
+**State:** complete since 2026-10-27; SAIR published the final results on 2026-12-06
 **Updated:** 2026-12-23 UTC by Claude (AI).
 
 ## Live
@@ -10,7 +10,9 @@
   passed** the official daily evaluation of 2026-10-28, with every case `ok`.
   polydisc (entry 1910) passed its first evaluation that day, with a total of
   10,317,863,116.
-- Last check: 2026-10-28, by `GET .../submissions/mine`.
+- Final results: all eight entries are ranked on SAIR's final board, published
+  2026-12-06 (README, "Final results").
+- Last check: 2026-12-23, by `GET .../leaderboard` and `GET .../submissions/mine`.
   `final-submissions/SHA256SUMS` matches the server's hashes for all eight.
 
 ## Now
@@ -19,18 +21,30 @@
 
 ## Next
 
-1. After the 2026-11-20 deadline: record the final evaluation results in
-   `SUBMISSIONS.md` and the README. (OP-51)
+- Nothing.
 
 ## Open questions
 
-- Nothing.
+- For the founder: whether to take part in Stage 2. (asked 2026-12-23)
+  - Options: A) take part; B) don't; C) decide once SAIR publishes Stage 2's
+    tracks and dates.
+  - Recommendation: C, because SAIR's public page lists no tracks or dates
+    yet: its page data names Stage 2, though its title still says Stage 1
+    (checked 2026-12-23). Gemini's conversation record
+    in the Drive's Active-Threads mentions proposals due on 2027-01-15, which
+    isn't confirmed.
+  - What happens meanwhile: nothing waits on it.
 
 ## Noticed
 
 - Nothing.
 
 ## Log
+
+- 2026-12-23 UTC · Claude (AI): recorded the final results (OP-51, #18) in
+  `SUBMISSIONS.md`, the README and `results/final-board-ours.json`, from SAIR's
+  final board of 2026-12-06. Places run from 6th of 47 (mertens) to 58th of 58
+  (polydisc, the organizers' starter). Only our own rows are kept.
 
 - 2026-12-23 UTC · Claude (AI): `.claude/settings.json` pre-approves one tool
   for Claude sessions in this repository: the project Drive connector's

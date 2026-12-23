@@ -23,8 +23,8 @@ every pull request before it merges (P4). Intent questions go to the founder (P5
 - **What it is:** the record of our Stage 1 entries in the SAIR Lean Kernel
   Challenge: every playground run, the final submitted files, and the official
   results.
-- **State:** complete. All eight problems have a formal entry. The final
-  evaluation runs after the 2026-11-20 deadline.
+- **State:** complete. All eight problems have a formal entry, and SAIR
+  published the final results on 2026-12-06 (README, "Final results").
 - **Test:** `cd final-submissions && sha256sum -c SHA256SUMS`, which proves the
   final files are byte-identical to what was submitted. CI runs it.
 - **Lean work:** `tools/session-setup.sh` installs the pinned Lean toolchain

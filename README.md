@@ -13,14 +13,15 @@ All eight Stage 1 problems have a formal entry, each with a complete,
 machine-checked correctness proof, and **all eight passed the official daily
 evaluation** (accepted, every hidden case `ok`). Seven passed on 2026-10-27;
 polydisc, submitted later that day, passed its first evaluation on 2026-10-28,
-when all eight passed again. No further entries are planned. The submission
-deadline is November 20, 2026, and the final evaluation runs after it.
+when all eight passed again. The submission deadline was November 20, 2026.
+SAIR published the final results on 2026-12-06, and all eight entries are
+ranked in them ([Final results](#final-results)).
 
 The exact submitted files are in [`final-submissions/`](final-submissions/).
 Their SHA-256 checksums ([`SHA256SUMS`](final-submissions/SHA256SUMS)) match the
 hashes the SAIR server recorded for each upload.
 
-| Problem | Entry | Solution (source run) | Author | Official total |
+| Problem | Entry | Solution (source run) | Author | Daily total |
 |---|---:|---|---|---:|
 | fib | 489 | [CPS fast doubling](problems/fib/run-0228_claude_fib_cps_doubling_001/) | Claude | 29,938,624 |
 | partition | 480 | [packed generating function, v3](problems/partition/run-0242_claude_partition_v3_001/) | Claude | 42,257,715 |
@@ -31,13 +32,37 @@ hashes the SAIR server recorded for each upload.
 | sha256 | 484 | [fused rounds](problems/sha256/run-0221_claude_sha256_fused_rounds_001/) | Claude | 29,039,341,230 |
 | polydisc | 1910 | [organizers' spec baseline](problems/polydisc/run-0164_chatgpt_polydisc_baseline_001/) | ChatGPT | 10,317,863,116 |
 
-Official totals come from the daily evaluation of 2026-10-27 (polydisc: 2026-10-28,
-its first). Each is the sum,
-over six hidden cases (fifteen for permanent), of the median of three kernel
-replays. [SUBMISSIONS.md](SUBMISSIONS.md) has submission times, the earlier
-entries these replaced, the full history and the submit command. The polydisc
+Daily totals come from the official daily evaluation of 2026-10-27
+(polydisc: 2026-10-28, its first). Each is the sum, over six hidden cases
+(fifteen for permanent), of the median of three kernel replays.
+[SUBMISSIONS.md](SUBMISSIONS.md) has submission times, the earlier entries
+these replaced, the full history and the submit command. The polydisc
 entry is the organizers' starter (`impl := discSpec`, proved by `rfl`). It was
 submitted so that every problem has an entry, not to compete on that problem.
+
+## Final results
+
+SAIR published its final board on 2026-12-06, from the final evaluation (data
+up to 2026-11-21). It ranks each problem's entries by official computation
+total, lower first. The final evaluation used its own hidden cases, so these
+totals aren't comparable with the daily totals above.
+
+| Problem | Entry | Final total | Final cases | Place |
+|---|---:|---:|---:|---:|
+| fib | 489 | 139,739,708 | 10 | 45 of 69 |
+| partition | 480 | 26,520,592,035 | 10 | 37 of 43 |
+| mertens | 530 | 71,172,639 | 10 | 6 of 47 |
+| primecount | 529 | 55,937,056 | 10 | 15 of 50 |
+| permanent | 483 | 17,311,915,334 | 25 | 28 of 39 |
+| ca-rule110 | 482 | 642,225,810 | 10 | 48 of 60 |
+| sha256 | 484 | 34,520,415,525 | 6 | 42 of 58 |
+| polydisc | 1910 | 10,680,243,219 | 6 | 58 of 58 |
+
+The place is the entry's rank among the ranked entries for that problem. Our
+own rows of the board are in
+[`results/final-board-ours.json`](results/final-board-ours.json), without
+other entrants' rows; our submission records (`GET .../submissions/mine`) give
+the same totals.
 
 ## About this record
 
@@ -53,6 +78,7 @@ totals are indicative, not official scores.
 ```
 final-submissions/<problem>/Submission.lean   the exact file submitted for each problem
 final-submissions/SHA256SUMS                  checksums (cd final-submissions && sha256sum -c SHA256SUMS)
+results/final-board-ours.json                 our rows of SAIR's final board (2026-12-06)
 problems/<problem>/run-<id>_<solution-name>/
     Submission.lean    the exact source that was run
     RESULT.md          verdict and per-case instruction counts
