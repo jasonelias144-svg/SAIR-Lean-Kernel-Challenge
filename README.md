@@ -34,8 +34,9 @@ hashes the SAIR server recorded for each upload.
 
 Daily totals come from the official daily evaluation of 2026-10-27
 (polydisc: 2026-10-28, its first). Each is the sum, over six hidden cases
-(fifteen for permanent), of the median of three kernel replays. [SUBMISSIONS.md](SUBMISSIONS.md) has submission times, the earlier
-entries these replaced, the full history and the submit command. The polydisc
+(fifteen for permanent), of the median of three kernel replays.
+[SUBMISSIONS.md](SUBMISSIONS.md) has submission times, the earlier entries
+these replaced, the full history and the submit command. The polydisc
 entry is the organizers' starter (`impl := discSpec`, proved by `rfl`). It was
 submitted so that every problem has an entry, not to compete on that problem.
 

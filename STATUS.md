@@ -1,7 +1,7 @@
 # Status: SAIR Lean Kernel Challenge
 
 **What this is:** our Stage 1 entries in the SAIR Lean Kernel Challenge; details in README.md
-**State:** complete. The deadline has passed, and SAIR published the final results on 2026-12-06
+**State:** complete since 2026-10-27; SAIR published the final results on 2026-12-06
 **Updated:** 2026-12-23 UTC by Claude (AI).
 
 ## Live
@@ -26,10 +26,11 @@
 ## Open questions
 
 - For the founder: whether to take part in Stage 2. (asked 2026-12-23)
-  - Options: A) take part; B) don't.
-  - Recommendation: decide once SAIR publishes Stage 2's tracks and dates.
-    SAIR's public page lists none yet: its page data names Stage 2, though its
-    title still says Stage 1 (checked 2026-12-23). Gemini's conversation record
+  - Options: A) take part; B) don't; C) decide once SAIR publishes Stage 2's
+    tracks and dates.
+  - Recommendation: C, because SAIR's public page lists no tracks or dates
+    yet: its page data names Stage 2, though its title still says Stage 1
+    (checked 2026-12-23). Gemini's conversation record
     in the Drive's Active-Threads mentions proposals due on 2027-01-15, which
     isn't confirmed.
   - What happens meanwhile: nothing waits on it.
@@ -40,7 +41,7 @@
 
 ## Log
 
-- 2026-12-23 UTC · Claude (AI): recorded the final results (OP-51) in
+- 2026-12-23 UTC · Claude (AI): recorded the final results (OP-51, #18) in
   `SUBMISSIONS.md`, the README and `results/final-board-ours.json`, from SAIR's
   final board of 2026-12-06. Places run from 6th of 47 (mertens) to 58th of 58
   (polydisc, the organizers' starter). Only our own rows are kept.

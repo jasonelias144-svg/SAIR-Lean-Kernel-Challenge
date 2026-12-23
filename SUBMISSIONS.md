@@ -29,7 +29,7 @@ Notes:
 
 - partition v3 (entry 480, submitted without a playground run) was
   **accepted** in playground run 242 (17,770,587, down from 47,526,495 for v2 in
-  run 220). Entry 480 stands; v2 does not need resubmitting.
+  run 220). Entry 480 stood; v2 was not resubmitted.
 - primecount v3 (entry 529, replacing 479) and mertens v3 (entry 530, replacing
   481) were submitted after being accepted in the playground:
 
