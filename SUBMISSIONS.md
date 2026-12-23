@@ -3,9 +3,10 @@
 Formal entries for Stage 1 of the Lean Kernel Challenge, team **LKC01-T00210**.
 For each problem, only the **latest** formal entry before the deadline
 (November 20, 2026, 23:59 AoE) counted, even if an earlier one scored better.
-Stage 1 is closed, so no more entries can be made. The way they were made is
-kept below as part of the record: each new entry was checked in the
-playground first, and was to improve on the one listed here.
+The deadline has passed. How entries were made is kept below as part of the
+record. The rule was to check a new entry in the playground first, and to
+replace an entry only with one that improved on it. Partition v3 (entry 480)
+was checked in run 242 after it was submitted (see the notes).
 
 Until the deadline, the daily provisional standings gave each entry's score.
 SAIR's final board, published on 2026-12-06, gives the final results
@@ -40,11 +41,12 @@ Notes:
 - polydisc (entry 1910) is the organizers' starter, unchanged except for comments:
   `impl := discSpec`, proved by `rfl`. It was accepted in playground run 164.
   It was submitted so that every problem has an entry, not to compete for rank.
-- The daily evaluation used two hidden inputs per group (six cases; fifteen
-  for permanent), against one per group in the playground. The final
-  evaluation used its own hidden cases ([Final results](#final-results)).
+- The daily evaluation used two hidden inputs per group (six cases), five per
+  group for permanent (fifteen cases), against one per group in the
+  playground. The final evaluation used its own hidden cases
+  ([Final results](#final-results)).
 
-## How to submit
+## How entries were submitted
 
 The format comes from the API guide on the competition site. The file goes in
 `payload.text` as plain text. Use a new UUID as `idempotencyKey` for each new
@@ -87,10 +89,10 @@ variation.
 
 SAIR published its final board (`GET .../leaderboard`, `boardType: final`)
 on 2026-12-06, from the final evaluation (data up to 2026-11-21). It ranks
-each problem's entries by official computation total, lower first. All eight entries are ranked, with
-every case completed. The final evaluation used its own hidden cases, so these
-totals aren't comparable with the daily totals above. `GET .../submissions/mine`
-gives the same totals as each entry's score.
+each problem's entries by official computation total, lower first. All eight
+entries are ranked, with every case completed. The final evaluation used its
+own hidden cases, so these totals aren't comparable with the daily totals
+above. `GET .../submissions/mine` gives the same totals as each entry's score.
 
 | Problem | Entry | Final total | Final cases | Place |
 |---|---:|---:|---:|---:|

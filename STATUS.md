@@ -25,11 +25,14 @@
 
 ## Open questions
 
-- For the founder: whether to take part in Stage 2. SAIR's public page names
-  Stage 2 but lists no tracks or dates yet (checked 2026-12-23). Gemini's
-  conversation record in the Drive's Active-Threads mentions proposals due on
-  2027-01-15, which isn't confirmed. Recommendation: decide once SAIR
-  publishes Stage 2's tracks and dates. (asked 2026-12-23)
+- For the founder: whether to take part in Stage 2. (asked 2026-12-23)
+  - Options: A) take part; B) don't.
+  - Recommendation: decide once SAIR publishes Stage 2's tracks and dates.
+    SAIR's public page lists none yet: its page data names Stage 2, though its
+    title still says Stage 1 (checked 2026-12-23). Gemini's conversation record
+    in the Drive's Active-Threads mentions proposals due on 2027-01-15, which
+    isn't confirmed.
+  - What happens meanwhile: nothing waits on it.
 
 ## Noticed
 

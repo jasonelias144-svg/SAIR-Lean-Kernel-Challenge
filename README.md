@@ -21,7 +21,7 @@ The exact submitted files are in [`final-submissions/`](final-submissions/).
 Their SHA-256 checksums ([`SHA256SUMS`](final-submissions/SHA256SUMS)) match the
 hashes the SAIR server recorded for each upload.
 
-| Problem | Entry | Solution (source run) | Author | Daily total (2026-10-27) |
+| Problem | Entry | Solution (source run) | Author | Daily total |
 |---|---:|---|---|---:|
 | fib | 489 | [CPS fast doubling](problems/fib/run-0228_claude_fib_cps_doubling_001/) | Claude | 29,938,624 |
 | partition | 480 | [packed generating function, v3](problems/partition/run-0242_claude_partition_v3_001/) | Claude | 42,257,715 |
@@ -32,10 +32,9 @@ hashes the SAIR server recorded for each upload.
 | sha256 | 484 | [fused rounds](problems/sha256/run-0221_claude_sha256_fused_rounds_001/) | Claude | 29,039,341,230 |
 | polydisc | 1910 | [organizers' spec baseline](problems/polydisc/run-0164_chatgpt_polydisc_baseline_001/) | ChatGPT | 10,317,863,116 |
 
-Daily totals come from the official daily evaluation of 2026-10-27 (polydisc: 2026-10-28,
-its first). Each is the sum,
-over six hidden cases (fifteen for permanent), of the median of three kernel
-replays. [SUBMISSIONS.md](SUBMISSIONS.md) has submission times, the earlier
+Daily totals come from the official daily evaluation of 2026-10-27
+(polydisc: 2026-10-28, its first). Each is the sum, over six hidden cases
+(fifteen for permanent), of the median of three kernel replays. [SUBMISSIONS.md](SUBMISSIONS.md) has submission times, the earlier
 entries these replaced, the full history and the submit command. The polydisc
 entry is the organizers' starter (`impl := discSpec`, proved by `rfl`). It was
 submitted so that every problem has an entry, not to compete on that problem.
@@ -44,8 +43,8 @@ submitted so that every problem has an entry, not to compete on that problem.
 
 SAIR published its final board on 2026-12-06, from the final evaluation (data
 up to 2026-11-21). It ranks each problem's entries by official computation
-total, lower first. The final evaluation used its own hidden cases, so these totals
-aren't comparable with the daily totals above.
+total, lower first. The final evaluation used its own hidden cases, so these
+totals aren't comparable with the daily totals above.
 
 | Problem | Entry | Final total | Final cases | Place |
 |---|---:|---:|---:|---:|
