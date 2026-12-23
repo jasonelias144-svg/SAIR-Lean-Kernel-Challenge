@@ -13,8 +13,9 @@ All eight Stage 1 problems have a formal entry, each with a complete,
 machine-checked correctness proof, and **all eight passed the official daily
 evaluation** (accepted, every hidden case `ok`). Seven passed on 2026-10-27;
 polydisc, submitted later that day, passed its first evaluation on 2026-10-28,
-when all eight passed again. No further entries are planned. The submission
-deadline is November 20, 2026, and the final evaluation runs after it.
+when all eight passed again. The submission deadline was November 20, 2026.
+SAIR published the final results on 2026-12-06, and all eight entries are
+ranked in them ([Final results](#final-results)).
 
 The exact submitted files are in [`final-submissions/`](final-submissions/).
 Their SHA-256 checksums ([`SHA256SUMS`](final-submissions/SHA256SUMS)) match the
@@ -39,6 +40,30 @@ entries these replaced, the full history and the submit command. The polydisc
 entry is the organizers' starter (`impl := discSpec`, proved by `rfl`). It was
 submitted so that every problem has an entry, not to compete on that problem.
 
+## Final results
+
+SAIR's final board, published 2026-12-06 from the final evaluation (data up to
+2026-11-21). Each problem is ranked by the entry's official computation total,
+lower first. The final evaluation used its own hidden cases, so these totals
+aren't comparable with the daily totals above.
+
+| Problem | Entry | Final total | Final cases | Place |
+|---|---:|---:|---:|---:|
+| fib | 489 | 139,739,708 | 10 | 45 of 69 |
+| partition | 480 | 26,520,592,035 | 10 | 37 of 43 |
+| mertens | 530 | 71,172,639 | 10 | 6 of 47 |
+| primecount | 529 | 55,937,056 | 10 | 15 of 50 |
+| permanent | 483 | 17,311,915,334 | 25 | 28 of 39 |
+| ca-rule110 | 482 | 642,225,810 | 10 | 48 of 60 |
+| sha256 | 484 | 34,520,415,525 | 6 | 42 of 58 |
+| polydisc | 1910 | 10,680,243,219 | 6 | 58 of 58 |
+
+The place is the entry's rank among the ranked entries for that problem. Our
+own rows of the board are in
+[`results/final-board-ours.json`](results/final-board-ours.json), without
+other entrants' rows; our submission records (`GET .../submissions/mine`) give
+the same totals.
+
 ## About this record
 
 The work came from three AI assistants on one account: ChatGPT, Grok and
@@ -53,6 +78,7 @@ totals are indicative, not official scores.
 ```
 final-submissions/<problem>/Submission.lean   the exact file submitted for each problem
 final-submissions/SHA256SUMS                  checksums (cd final-submissions && sha256sum -c SHA256SUMS)
+results/final-board-ours.json                 our rows of SAIR's final board (2026-12-06)
 problems/<problem>/run-<id>_<solution-name>/
     Submission.lean    the exact source that was run
     RESULT.md          verdict and per-case instruction counts

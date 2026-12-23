@@ -80,7 +80,28 @@ On 2026-10-28 all eight entries were accepted again, with every case `ok`. The
 seven earlier totals moved by at most 0.12%, which is ordinary measurement
 variation.
 
-The final evaluation runs separately after the deadline.
+### Final results
+
+SAIR's final board (`GET .../leaderboard`, `boardType: final`), published
+2026-12-06 from the final evaluation (data up to 2026-11-21), ranked by
+official computation total, lower first. All eight entries are ranked, with
+every case completed. The final evaluation used its own hidden cases, so these
+totals aren't comparable with the daily totals above. `GET .../submissions/mine`
+gives the same totals as each entry's score.
+
+| Problem | Entry | Final total | Final cases | Place |
+|---|---:|---:|---:|---:|
+| fib | 489 | 139,739,708 | 10 | 45 of 69 |
+| partition | 480 | 26,520,592,035 | 10 | 37 of 43 |
+| mertens | 530 | 71,172,639 | 10 | 6 of 47 |
+| primecount | 529 | 55,937,056 | 10 | 15 of 50 |
+| permanent | 483 | 17,311,915,334 | 25 | 28 of 39 |
+| ca-rule110 | 482 | 642,225,810 | 10 | 48 of 60 |
+| sha256 | 484 | 34,520,415,525 | 6 | 42 of 58 |
+| polydisc | 1910 | 10,680,243,219 | 6 | 58 of 58 |
+
+Our rows of the board, without other entrants' rows or team details:
+[`results/final-board-ours.json`](results/final-board-ours.json).
 
 ## History
 
@@ -92,3 +113,5 @@ The final evaluation runs separately after the deadline.
 | 2026-09-24 | 529, 530 | primecount, mertens | v3 submitted formally, replacing 479 and 481 |
 | 2026-10-27 | 1910 | polydisc | Spec baseline (run 164) submitted, so all eight problems have an entry |
 | 2026-10-28 | 1910 | polydisc | First daily evaluation: accepted, 6/6 cases `ok`. All eight entries pass |
+| 2026-11-21 | all eight | all | Final evaluation (data cutoff 2026-11-21 11:59 UTC) |
+| 2026-12-06 | all eight | all | SAIR publishes the final board; all eight entries ranked |

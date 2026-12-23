@@ -1,0 +1,210 @@
+{
+ "source": "SAIR public API, GET /competitions/lean-kernel-challenge/leaderboard and /submissions/mine, read 2026-12-23 by Claude (AI). Only this team's rows; other entrants' rows and all team-identifying fields are left out.",
+ "boardMeta": {
+  "configuredUpdateTimeUtc": "08:00",
+  "boardType": "final",
+  "contractVersion": "7e1fefc5f444f04786aa9aa460c7acc60927ff28",
+  "excludedCount": 1,
+  "unresolvedCount": 0,
+  "editionStatus": "ready",
+  "rankBy": "official",
+  "published": true,
+  "publishedAt": "2026-12-06T21:41:56.223029323Z",
+  "batchId": "lkc-trial-t2",
+  "dataCutoffAt": "2026-11-21T11:59:59Z"
+ },
+ "entries": [
+  {
+   "problem": "fib",
+   "submissionId": "489",
+   "rank": 45,
+   "rankingContract": "computation-total-v1",
+   "rankingWork": "139739708",
+   "computationTotal": "139739708",
+   "curveWork": "139739708",
+   "correctnessWork": "2362590943",
+   "correctnessRole": "verification-only",
+   "coverage": {
+    "completed": 10,
+    "planned": 10
+   },
+   "peakMemoryBytes": 80916480,
+   "entrantKind": "team",
+   "rankedEntries": 69,
+   "submissionsMine": {
+    "status": "accepted",
+    "lifecycle": "completed",
+    "score": "139739708 instructions",
+    "rawUploadSha256": "928b6859146724d8ad784d357173bd1596e997cbdc0af3dcc73e2b58c8da3a1b"
+   }
+  },
+  {
+   "problem": "partition",
+   "submissionId": "480",
+   "rank": 37,
+   "rankingContract": "computation-total-v1",
+   "rankingWork": "26520592035",
+   "computationTotal": "26520592035",
+   "curveWork": "26520592035",
+   "correctnessWork": "3123576709",
+   "correctnessRole": "verification-only",
+   "coverage": {
+    "completed": 10,
+    "planned": 10
+   },
+   "peakMemoryBytes": 228446208,
+   "entrantKind": "team",
+   "rankedEntries": 43,
+   "submissionsMine": {
+    "status": "accepted",
+    "lifecycle": "completed",
+    "score": "26520592035 instructions",
+    "rawUploadSha256": "d0d85bcf39096227f9e0564d584afe545b59c388f0c40537609884975f95ee91"
+   }
+  },
+  {
+   "problem": "mertens",
+   "submissionId": "530",
+   "rank": 6,
+   "rankingContract": "computation-total-v1",
+   "rankingWork": "71172639",
+   "computationTotal": "71172639",
+   "curveWork": "71172639",
+   "correctnessWork": "21791474353",
+   "correctnessRole": "verification-only",
+   "coverage": {
+    "completed": 10,
+    "planned": 10
+   },
+   "peakMemoryBytes": 123654144,
+   "entrantKind": "team",
+   "rankedEntries": 47,
+   "submissionsMine": {
+    "status": "accepted",
+    "lifecycle": "completed",
+    "score": "71172639 instructions",
+    "rawUploadSha256": "eba2de391dd510b437209d7e1df882cb8d10115f24a60da276a6f2b8675aefd9"
+   }
+  },
+  {
+   "problem": "primecount",
+   "submissionId": "529",
+   "rank": 15,
+   "rankingContract": "computation-total-v1",
+   "rankingWork": "55937056",
+   "computationTotal": "55937056",
+   "curveWork": "55937056",
+   "correctnessWork": "9693154538",
+   "correctnessRole": "verification-only",
+   "coverage": {
+    "completed": 10,
+    "planned": 10
+   },
+   "peakMemoryBytes": 95940608,
+   "entrantKind": "team",
+   "rankedEntries": 50,
+   "submissionsMine": {
+    "status": "accepted",
+    "lifecycle": "completed",
+    "score": "55937056 instructions",
+    "rawUploadSha256": "f06ce251004c07d7d66e02621e57d0fba3473800dfa3b43ba994cb1ec44b537e"
+   }
+  },
+  {
+   "problem": "permanent",
+   "submissionId": "483",
+   "rank": 28,
+   "rankingContract": "computation-total-v1",
+   "rankingWork": "17311915334",
+   "computationTotal": "17311915334",
+   "curveWork": "17311915334",
+   "correctnessWork": "6044651997",
+   "correctnessRole": "verification-only",
+   "coverage": {
+    "completed": 25,
+    "planned": 25
+   },
+   "peakMemoryBytes": 906842112,
+   "entrantKind": "team",
+   "rankedEntries": 39,
+   "submissionsMine": {
+    "status": "accepted",
+    "lifecycle": "completed",
+    "score": "17311915334 instructions",
+    "rawUploadSha256": "e3cd747483a744551d3db5ab646471e18a5a0cf40aad31f9ed596ee4c12416e2"
+   }
+  },
+  {
+   "problem": "ca-rule110",
+   "submissionId": "482",
+   "rank": 48,
+   "rankingContract": "computation-total-v1",
+   "rankingWork": "642225810",
+   "computationTotal": "642225810",
+   "curveWork": "642225810",
+   "correctnessWork": "4083236297",
+   "correctnessRole": "verification-only",
+   "coverage": {
+    "completed": 10,
+    "planned": 10
+   },
+   "peakMemoryBytes": 82960384,
+   "entrantKind": "team",
+   "rankedEntries": 60,
+   "submissionsMine": {
+    "status": "accepted",
+    "lifecycle": "completed",
+    "score": "642225810 instructions",
+    "rawUploadSha256": "28eef00564de612d6936e3acfe8cc6848ae5035c8674847f26bf0375c2ed11dd"
+   }
+  },
+  {
+   "problem": "sha256",
+   "submissionId": "484",
+   "rank": 42,
+   "rankingContract": "computation-total-v1",
+   "rankingWork": "34520415525",
+   "computationTotal": "34520415525",
+   "curveWork": "34520415525",
+   "correctnessWork": "2929834672",
+   "correctnessRole": "verification-only",
+   "coverage": {
+    "completed": 6,
+    "planned": 6
+   },
+   "peakMemoryBytes": 592257024,
+   "entrantKind": "team",
+   "rankedEntries": 58,
+   "submissionsMine": {
+    "status": "accepted",
+    "lifecycle": "completed",
+    "score": "34520415525 instructions",
+    "rawUploadSha256": "f224d1d55c573a0a1ef38262660a506b4fb31f8b46402ad685295e40e30880a7"
+   }
+  },
+  {
+   "problem": "polydisc",
+   "submissionId": "1910",
+   "rank": 58,
+   "rankingContract": "computation-total-v1",
+   "rankingWork": "10680243219",
+   "computationTotal": "10680243219",
+   "curveWork": "10680243219",
+   "correctnessWork": "332841049",
+   "correctnessRole": "verification-only",
+   "coverage": {
+    "completed": 6,
+    "planned": 6
+   },
+   "peakMemoryBytes": 152563712,
+   "entrantKind": "team",
+   "rankedEntries": 58,
+   "submissionsMine": {
+    "status": "accepted",
+    "lifecycle": "completed",
+    "score": "10680243219 instructions",
+    "rawUploadSha256": "8cf361a14699c741916e8664320937867a78320053cc49ce79da3920b6a4768e"
+   }
+  }
+ ]
+}
